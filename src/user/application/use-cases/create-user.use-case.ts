@@ -6,7 +6,6 @@ import {
 } from '../ports/user.repository.port';
 import { CreateUserDto } from '../../dtos/create-user.dto';
 
-@Injectable()
 export class CreateUserUseCase {
   constructor(
     @Inject(User_Repository)
